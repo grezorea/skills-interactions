@@ -1,0 +1,4 @@
+[
+  {"x": 10, "y": 20, "w": 220, "h": 30, "label": "customer email"},
+  {"x": 10, "y": 60, "w": 160, "h": 30, "label": "account balance"}
+]
