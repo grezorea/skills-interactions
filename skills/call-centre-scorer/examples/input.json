@@ -1,0 +1,36 @@
+{
+  "records": [
+    {
+      "campaign": "sample-campaign",
+      "calls": "sample-calls",
+      "answered": "sample-answered",
+      "callbacks_due": "2026-12-23",
+      "contact_rate": 10,
+      "conversion": 10,
+      "callback_backlog": 10,
+      "notes": "call campaign review 3 items, watch consent missing"
+    },
+    {
+      "campaign": "sample-2",
+      "calls": "sample-calls",
+      "answered": "sample-answered",
+      "callbacks_due": "2026-12-23",
+      "contact_rate": 10,
+      "conversion": 10,
+      "callback_backlog": 10,
+      "notes": "call campaign review 3 items, watch consent missing"
+    }
+  ],
+  "compare_records": [
+    {
+      "campaign": "sample-campaign",
+      "calls": "sample-calls",
+      "answered": "sample-answered",
+      "callbacks_due": "2026-12-23",
+      "contact_rate": 10,
+      "conversion": 10,
+      "callback_backlog": 10,
+      "notes": "call campaign review 3 items, watch consent missing"
+    }
+  ]
+}

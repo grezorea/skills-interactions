@@ -1,0 +1,36 @@
+{
+  "records": [
+    {
+      "event_ref": "sample-event_ref",
+      "date": "2026-12-23",
+      "guests": "sample-guests",
+      "deposit_paid": "sample-deposit_paid",
+      "occupancy": 10,
+      "deposit_rate": 10,
+      "upsell_value": 10,
+      "notes": "event booking review 3 items, watch deposit unpaid"
+    },
+    {
+      "event_ref": "sample-2",
+      "date": "2026-12-23",
+      "guests": "sample-guests",
+      "deposit_paid": "sample-deposit_paid",
+      "occupancy": 10,
+      "deposit_rate": 10,
+      "upsell_value": 10,
+      "notes": "event booking review 3 items, watch deposit unpaid"
+    }
+  ],
+  "compare_records": [
+    {
+      "event_ref": "sample-event_ref",
+      "date": "2026-12-23",
+      "guests": "sample-guests",
+      "deposit_paid": "sample-deposit_paid",
+      "occupancy": 10,
+      "deposit_rate": 10,
+      "upsell_value": 10,
+      "notes": "event booking review 3 items, watch deposit unpaid"
+    }
+  ]
+}

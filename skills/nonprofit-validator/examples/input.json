@@ -1,0 +1,36 @@
+{
+  "records": [
+    {
+      "programme": "sample-programme",
+      "donors": "sample-donors",
+      "raised": "sample-raised",
+      "spent": "sample-spent",
+      "donor_retention": 10,
+      "cost_per_donor": 10,
+      "grant_deadlines": 10,
+      "notes": "donor programme review 3 items, watch grant report due"
+    },
+    {
+      "programme": "sample-2",
+      "donors": "sample-donors",
+      "raised": "sample-raised",
+      "spent": "sample-spent",
+      "donor_retention": 10,
+      "cost_per_donor": 10,
+      "grant_deadlines": 10,
+      "notes": "donor programme review 3 items, watch grant report due"
+    }
+  ],
+  "compare_records": [
+    {
+      "programme": "sample-programme",
+      "donors": "sample-donors",
+      "raised": "sample-raised",
+      "spent": "sample-spent",
+      "donor_retention": 10,
+      "cost_per_donor": 10,
+      "grant_deadlines": 10,
+      "notes": "donor programme review 3 items, watch grant report due"
+    }
+  ]
+}

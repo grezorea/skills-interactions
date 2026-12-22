@@ -1,0 +1,33 @@
+{
+  "records": [
+    {
+      "queue": "sample-queue",
+      "open_tickets": "sample-open_tickets",
+      "sla_breaches": "sample-sla_breaches",
+      "csat": 10,
+      "first_response_min": 10,
+      "resolution_hours": 10,
+      "notes": "ticket queue review 3 items, watch sla breach"
+    },
+    {
+      "queue": "sample-2",
+      "open_tickets": "sample-open_tickets",
+      "sla_breaches": "sample-sla_breaches",
+      "csat": 10,
+      "first_response_min": 10,
+      "resolution_hours": 10,
+      "notes": "ticket queue review 3 items, watch sla breach"
+    }
+  ],
+  "compare_records": [
+    {
+      "queue": "sample-queue",
+      "open_tickets": "sample-open_tickets",
+      "sla_breaches": "sample-sla_breaches",
+      "csat": 10,
+      "first_response_min": 10,
+      "resolution_hours": 10,
+      "notes": "ticket queue review 3 items, watch sla breach"
+    }
+  ]
+}

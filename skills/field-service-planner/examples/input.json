@@ -1,0 +1,36 @@
+{
+  "records": [
+    {
+      "job_ref": "sample-job_ref",
+      "site": "sample-site",
+      "scheduled_at": "2026-12-23",
+      "engineer": "sample-engineer",
+      "first_fix_rate": 10,
+      "travel_minutes": 10,
+      "jobs_day": 10,
+      "notes": "job visit review 3 items, watch parts missing"
+    },
+    {
+      "job_ref": "sample-2",
+      "site": "sample-site",
+      "scheduled_at": "2026-12-23",
+      "engineer": "sample-engineer",
+      "first_fix_rate": 10,
+      "travel_minutes": 10,
+      "jobs_day": 10,
+      "notes": "job visit review 3 items, watch parts missing"
+    }
+  ],
+  "compare_records": [
+    {
+      "job_ref": "sample-job_ref",
+      "site": "sample-site",
+      "scheduled_at": "2026-12-23",
+      "engineer": "sample-engineer",
+      "first_fix_rate": 10,
+      "travel_minutes": 10,
+      "jobs_day": 10,
+      "notes": "job visit review 3 items, watch parts missing"
+    }
+  ]
+}

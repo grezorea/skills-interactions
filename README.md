@@ -62,3 +62,8 @@ work moves at the speed of thought — efficiently and at low cost.
 https://grezorea.com · hello@grezorea.com
 
 Skill by Grezorea — https://grezorea.com
+
+
+## Bulk wave 1 — 2026-12-22 (50 new verified skills)
+
+Domain-specific skills (25 business domains x 10 task algorithms across the family), each with working script, example, references and offline tests; quality gate verified. Full list: `call-centre-audit`, `call-centre-calculator`, `call-centre-classifier`, `call-centre-comparator`, `call-centre-extractor`, `call-centre-planner`, `call-centre-scorer`, `call-centre-sequencer`, `call-centre-summariser`, `call-centre-validator`, `events-venue-audit`, `events-venue-calculator`, `events-venue-classifier`, `events-venue-comparator`, `events-venue-extractor`, `events-venue-planner`, `events-venue-scorer`, `events-venue-sequencer`, `events-venue-summariser`, `events-venue-validator`, `field-service-audit`, `field-service-calculator`, `field-service-classifier`, `field-service-comparator`, `field-service-extractor`, `field-service-planner`, `field-service-scorer`, `field-service-sequencer`, `field-service-summariser`, `field-service-validator`, `nonprofit-audit`, `nonprofit-calculator`, `nonprofit-classifier`, `nonprofit-comparator`, `nonprofit-extractor`, `nonprofit-planner`, `nonprofit-scorer`, `nonprofit-sequencer`, `nonprofit-summariser`, `nonprofit-validator`, `support-desk-audit`, `support-desk-calculator`, `support-desk-classifier`, `support-desk-comparator`, `support-desk-extractor`, `support-desk-planner`, `support-desk-scorer`, `support-desk-sequencer`, `support-desk-summariser`, `support-desk-validator`
