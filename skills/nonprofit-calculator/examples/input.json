@@ -1,36 +1,66 @@
 {
   "records": [
     {
-      "programme": "sample-programme",
-      "donors": "sample-donors",
-      "raised": "sample-raised",
-      "spent": "sample-spent",
-      "donor_retention": 10,
-      "cost_per_donor": 10,
-      "grant_deadlines": 10,
-      "notes": "donor programme review 3 items, watch grant report due"
+      "donation_id": "DON-4001",
+      "donor_ref": "donor-881",
+      "amount": 250,
+      "received_at": "2027-01-03",
+      "fund_type": "unrestricted",
+      "recurring_status": "active",
+      "consent": "recorded",
+      "retention_rate": 0.68,
+      "admin_cost_rate": 0.14,
+      "days_to_acknowledge": 1,
+      "notes": "monthly donor, thanked same week"
     },
     {
-      "programme": "sample-2",
-      "donors": "sample-donors",
-      "raised": "sample-raised",
-      "spent": "sample-spent",
-      "donor_retention": 10,
-      "cost_per_donor": 10,
-      "grant_deadlines": 10,
-      "notes": "donor programme review 3 items, watch grant report due"
+      "donation_id": "DON-4002",
+      "donor_ref": "donor-902",
+      "amount": 5000,
+      "received_at": "2027-01-04",
+      "fund_type": "restricted",
+      "purpose": "school meals",
+      "recurring_status": "one-off",
+      "consent": "recorded",
+      "retention_rate": 0.5,
+      "admin_cost_rate": 0.28,
+      "days_to_acknowledge": 5,
+      "notes": "restricted grant for meals"
+    },
+    {
+      "donation_id": "DON-4003",
+      "donor_ref": "donor-915",
+      "amount": 15000,
+      "received_at": "2026-12-18",
+      "fund_type": "restricted",
+      "recurring_status": "failed",
+      "contact_planned": "yes",
+      "retention_rate": 0.38,
+      "admin_cost_rate": 0.46,
+      "days_to_acknowledge": 12,
+      "notes": "restricted fund misuse risk, consent missing on file"
     }
   ],
   "compare_records": [
     {
-      "programme": "sample-programme",
-      "donors": "sample-donors",
-      "raised": "sample-raised",
-      "spent": "sample-spent",
-      "donor_retention": 10,
-      "cost_per_donor": 10,
-      "grant_deadlines": 10,
-      "notes": "donor programme review 3 items, watch grant report due"
+      "donation_id": "DON-4001",
+      "donor_ref": "donor-881",
+      "amount": 250,
+      "received_at": "2027-01-03",
+      "fund_type": "unrestricted",
+      "retention_rate": 0.68,
+      "admin_cost_rate": 0.14,
+      "days_to_acknowledge": 1
+    },
+    {
+      "donation_id": "DON-4004",
+      "donor_ref": "donor-930",
+      "amount": 100,
+      "received_at": "2027-01-05",
+      "fund_type": "unrestricted",
+      "retention_rate": 0.7,
+      "admin_cost_rate": 0.12,
+      "days_to_acknowledge": 2
     }
   ]
 }

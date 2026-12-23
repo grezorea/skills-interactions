@@ -1,0 +1,33 @@
+{
+  "skill": "nonprofit-classifier",
+  "domain": "nonprofit",
+  "algorithm": "classify",
+  "thresholds": {
+    "ack_watch_days": 3,
+    "ack_breach_days": 7,
+    "admin_watch": 0.25,
+    "admin_breach": 0.4,
+    "retention_watch": 0.45,
+    "large_gift": 10000
+  },
+  "weights": {
+    "completeness": 50,
+    "metrics": 20,
+    "risk": 30
+  },
+  "required": [
+    "donation_id",
+    "donor_ref",
+    "amount",
+    "received_at"
+  ],
+  "metrics": [
+    "retention_rate",
+    "admin_cost_rate",
+    "days_to_acknowledge"
+  ],
+  "risks": [
+    "restricted fund misuse",
+    "consent missing"
+  ]
+}

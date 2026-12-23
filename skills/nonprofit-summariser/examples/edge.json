@@ -1,0 +1,47 @@
+{
+  "records": [
+    {
+      "donation_id": "DON-EDGE",
+      "donor_ref": "",
+      "amount": "generous",
+      "received_at": "recently",
+      "fund_type": "special",
+      "recurring_status": "sometimes",
+      "retention_rate": "good",
+      "admin_cost_rate": null,
+      "days_to_acknowledge": [],
+      "notes": "vague fundraising export"
+    },
+    {
+      "donor_ref": "donor-999",
+      "amount": -50,
+      "received_at": "2026-12-01",
+      "fund_type": "restricted",
+      "retention_rate": 0.3,
+      "admin_cost_rate": 0.6,
+      "days_to_acknowledge": 30
+    },
+    "not-an-object",
+    {
+      "donation_id": "DON-4001",
+      "donor_ref": "donor-881",
+      "amount": 250,
+      "received_at": "2027-01-03",
+      "fund_type": "unrestricted",
+      "retention_rate": 0.68,
+      "admin_cost_rate": 0.14,
+      "days_to_acknowledge": 1
+    },
+    {
+      "donation_id": "DON-4001",
+      "donor_ref": "donor-881",
+      "amount": 250,
+      "received_at": "2027-01-03",
+      "fund_type": "unrestricted",
+      "retention_rate": 0.68,
+      "admin_cost_rate": 0.14,
+      "days_to_acknowledge": 1
+    }
+  ],
+  "compare_records": []
+}
