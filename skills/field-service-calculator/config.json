@@ -1,0 +1,32 @@
+{
+  "skill": "field-service-calculator",
+  "domain": "field service",
+  "algorithm": "calculate",
+  "thresholds": {
+    "travel_watch_minutes": 90,
+    "travel_breach_minutes": 150,
+    "ftf_watch": 0.8,
+    "ftf_breach": 0.65,
+    "sla_watch_hours": 8
+  },
+  "weights": {
+    "completeness": 20,
+    "metrics": 70,
+    "risk": 10
+  },
+  "required": [
+    "job_id",
+    "site",
+    "scheduled_at",
+    "technician"
+  ],
+  "metrics": [
+    "travel_minutes",
+    "first_time_fix_rate",
+    "sla_hours_left"
+  ],
+  "risks": [
+    "parts missing",
+    "repeat visit"
+  ]
+}

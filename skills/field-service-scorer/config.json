@@ -1,0 +1,32 @@
+{
+  "skill": "field-service-scorer",
+  "domain": "field service",
+  "algorithm": "score",
+  "thresholds": {
+    "travel_watch_minutes": 90,
+    "travel_breach_minutes": 150,
+    "ftf_watch": 0.8,
+    "ftf_breach": 0.65,
+    "sla_watch_hours": 8
+  },
+  "weights": {
+    "completeness": 45,
+    "metrics": 40,
+    "risk": 15
+  },
+  "required": [
+    "job_id",
+    "site",
+    "scheduled_at",
+    "technician"
+  ],
+  "metrics": [
+    "travel_minutes",
+    "first_time_fix_rate",
+    "sla_hours_left"
+  ],
+  "risks": [
+    "parts missing",
+    "repeat visit"
+  ]
+}
