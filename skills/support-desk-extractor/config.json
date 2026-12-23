@@ -1,0 +1,32 @@
+{
+  "skill": "support-desk-extractor",
+  "domain": "support desk",
+  "algorithm": "extract",
+  "thresholds": {
+    "csat_floor": 4.0,
+    "reopen_watch": 1,
+    "reopen_breach": 3,
+    "waiting_watch_days": 3,
+    "waiting_breach_days": 7
+  },
+  "weights": {
+    "completeness": 60,
+    "metrics": 10,
+    "risk": 30
+  },
+  "required": [
+    "ticket_id",
+    "priority",
+    "status",
+    "created_at"
+  ],
+  "metrics": [
+    "first_response_hours",
+    "resolution_hours",
+    "csat"
+  ],
+  "risks": [
+    "sla breach",
+    "customer waiting"
+  ]
+}

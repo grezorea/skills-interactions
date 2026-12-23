@@ -1,33 +1,61 @@
 {
   "records": [
     {
-      "queue": "sample-queue",
-      "open_tickets": "sample-open_tickets",
-      "sla_breaches": "sample-sla_breaches",
-      "csat": 10,
-      "first_response_min": 10,
-      "resolution_hours": 10,
-      "notes": "ticket queue review 3 items, watch sla breach"
+      "ticket_id": "TKT-5001",
+      "priority": "normal",
+      "status": "resolved",
+      "created_at": "2027-01-04T10:00",
+      "assignee": "agent-ria",
+      "first_response_hours": 2,
+      "resolution_hours": 20,
+      "csat": 4.8,
+      "reopened_count": 0,
+      "notes": "password reset, confirmed working"
     },
     {
-      "queue": "sample-2",
-      "open_tickets": "sample-open_tickets",
-      "sla_breaches": "sample-sla_breaches",
-      "csat": 10,
-      "first_response_min": 10,
-      "resolution_hours": 10,
-      "notes": "ticket queue review 3 items, watch sla breach"
+      "ticket_id": "TKT-5002",
+      "priority": "high",
+      "status": "pending",
+      "created_at": "2027-01-03T09:00",
+      "assignee": "agent-omar",
+      "first_response_hours": 6,
+      "resolution_hours": 50,
+      "csat": 4.2,
+      "reopened_count": 1,
+      "waiting_days": 4,
+      "notes": "waiting on customer logs"
+    },
+    {
+      "ticket_id": "TKT-5003",
+      "priority": "urgent",
+      "status": "open",
+      "created_at": "2026-12-30T08:00",
+      "assignee": "",
+      "first_response_hours": 9,
+      "resolution_hours": 200,
+      "csat": 2.5,
+      "reopened_count": 4,
+      "notes": "sla breach on urgent ticket, customer waiting since December"
     }
   ],
   "compare_records": [
     {
-      "queue": "sample-queue",
-      "open_tickets": "sample-open_tickets",
-      "sla_breaches": "sample-sla_breaches",
-      "csat": 10,
-      "first_response_min": 10,
-      "resolution_hours": 10,
-      "notes": "ticket queue review 3 items, watch sla breach"
+      "ticket_id": "TKT-5001",
+      "priority": "normal",
+      "status": "resolved",
+      "created_at": "2027-01-04T10:00",
+      "first_response_hours": 2,
+      "resolution_hours": 20,
+      "csat": 4.8
+    },
+    {
+      "ticket_id": "TKT-5004",
+      "priority": "low",
+      "status": "new",
+      "created_at": "2027-01-05T12:00",
+      "first_response_hours": 5,
+      "resolution_hours": 0,
+      "csat": 5
     }
   ]
 }
