@@ -1,36 +1,63 @@
 {
   "records": [
     {
-      "campaign": "sample-campaign",
-      "calls": "sample-calls",
-      "answered": "sample-answered",
-      "callbacks_due": "2026-12-23",
-      "contact_rate": 10,
-      "conversion": 10,
-      "callback_backlog": 10,
-      "notes": "call campaign review 3 items, watch consent missing"
+      "agent_id": "AG-1001",
+      "queue": "support",
+      "shift_date": "2027-01-05",
+      "status": "completed",
+      "occupancy": 0.78,
+      "adherence": 0.96,
+      "avg_handle_seconds": 360,
+      "qa_score": 92,
+      "calls_handled": 54,
+      "break_overdue_minutes": 0,
+      "notes": "steady shift, coaching done"
     },
     {
-      "campaign": "sample-2",
-      "calls": "sample-calls",
-      "answered": "sample-answered",
-      "callbacks_due": "2026-12-23",
-      "contact_rate": 10,
-      "conversion": 10,
-      "callback_backlog": 10,
-      "notes": "call campaign review 3 items, watch consent missing"
+      "agent_id": "AG-1002",
+      "queue": "billing",
+      "shift_date": "2027-01-05",
+      "status": "completed",
+      "occupancy": 0.92,
+      "adherence": 0.87,
+      "avg_handle_seconds": 540,
+      "qa_score": 84,
+      "calls_handled": 61,
+      "break_overdue_minutes": 5,
+      "notes": "billing peak after invoice run"
+    },
+    {
+      "agent_id": "AG-1003",
+      "queue": "complaints",
+      "shift_date": "2027-01-05",
+      "status": "completed",
+      "occupancy": 0.98,
+      "adherence": 0.72,
+      "avg_handle_seconds": 810,
+      "qa_score": 68,
+      "calls_handled": 47,
+      "break_overdue_minutes": 40,
+      "notes": "abandoned spike on complaints queue, recording missing on two calls"
     }
   ],
   "compare_records": [
     {
-      "campaign": "sample-campaign",
-      "calls": "sample-calls",
-      "answered": "sample-answered",
-      "callbacks_due": "2026-12-23",
-      "contact_rate": 10,
-      "conversion": 10,
-      "callback_backlog": 10,
-      "notes": "call campaign review 3 items, watch consent missing"
+      "agent_id": "AG-1001",
+      "queue": "support",
+      "shift_date": "2027-01-05",
+      "status": "completed",
+      "occupancy": 0.78,
+      "adherence": 0.96,
+      "avg_handle_seconds": 360
+    },
+    {
+      "agent_id": "AG-1004",
+      "queue": "sales",
+      "shift_date": "2027-01-06",
+      "status": "scheduled",
+      "occupancy": 0.0,
+      "adherence": 1.0,
+      "avg_handle_seconds": 300
     }
   ]
 }

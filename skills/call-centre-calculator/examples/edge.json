@@ -1,0 +1,43 @@
+{
+  "records": [
+    {
+      "agent_id": "AG-EDGE",
+      "queue": "misc",
+      "shift_date": "tomorrow",
+      "status": "around",
+      "occupancy": "busy",
+      "adherence": null,
+      "avg_handle_seconds": [],
+      "notes": "vague rota export"
+    },
+    {
+      "queue": "support",
+      "shift_date": "2026-12-20",
+      "status": "absent",
+      "occupancy": 0.99,
+      "adherence": 0.5,
+      "avg_handle_seconds": 900,
+      "calls_handled": 30
+    },
+    "not-an-object",
+    {
+      "agent_id": "AG-1001",
+      "queue": "support",
+      "shift_date": "2027-01-05",
+      "status": "completed",
+      "occupancy": 0.78,
+      "adherence": 0.96,
+      "avg_handle_seconds": 360
+    },
+    {
+      "agent_id": "AG-1001",
+      "queue": "support",
+      "shift_date": "2027-01-05",
+      "status": "completed",
+      "occupancy": 0.78,
+      "adherence": 0.96,
+      "avg_handle_seconds": 360
+    }
+  ],
+  "compare_records": []
+}

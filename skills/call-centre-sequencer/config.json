@@ -1,0 +1,35 @@
+{
+  "skill": "call-centre-sequencer",
+  "domain": "call centre",
+  "algorithm": "sequence",
+  "thresholds": {
+    "occupancy_watch": 0.9,
+    "occupancy_breach": 0.95,
+    "adherence_watch": 0.9,
+    "adherence_breach": 0.8,
+    "aht_watch_seconds": 480,
+    "aht_breach_seconds": 720,
+    "qa_floor": 80,
+    "break_overdue_watch_minutes": 15
+  },
+  "weights": {
+    "completeness": 25,
+    "metrics": 25,
+    "risk": 50
+  },
+  "required": [
+    "agent_id",
+    "queue",
+    "shift_date",
+    "status"
+  ],
+  "metrics": [
+    "occupancy",
+    "adherence",
+    "avg_handle_seconds"
+  ],
+  "risks": [
+    "abandoned spike",
+    "recording missing"
+  ]
+}
