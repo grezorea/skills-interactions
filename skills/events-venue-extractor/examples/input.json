@@ -1,36 +1,70 @@
 {
   "records": [
     {
-      "event_ref": "sample-event_ref",
-      "date": "2026-12-23",
-      "guests": "sample-guests",
-      "deposit_paid": "sample-deposit_paid",
-      "occupancy": 10,
-      "deposit_rate": 10,
-      "upsell_value": 10,
-      "notes": "event booking review 3 items, watch deposit unpaid"
+      "booking_ref": "EV-2001",
+      "space": "main-hall",
+      "event_date": "2027-02-14",
+      "guests": 120,
+      "capacity": 180,
+      "status": "confirmed",
+      "capacity_utilisation": 0.67,
+      "deposit_paid_rate": 0.5,
+      "days_to_event": 45,
+      "catering_count": 120,
+      "setup_hours": 3,
+      "notes": "wedding, final numbers confirmed"
     },
     {
-      "event_ref": "sample-2",
-      "date": "2026-12-23",
-      "guests": "sample-guests",
-      "deposit_paid": "sample-deposit_paid",
-      "occupancy": 10,
-      "deposit_rate": 10,
-      "upsell_value": 10,
-      "notes": "event booking review 3 items, watch deposit unpaid"
+      "booking_ref": "EV-2002",
+      "space": "conference-room",
+      "event_date": "2027-01-20",
+      "guests": 38,
+      "capacity": 40,
+      "status": "confirmed",
+      "capacity_utilisation": 0.95,
+      "deposit_paid_rate": 0.6,
+      "days_to_event": 20,
+      "catering_count": 38,
+      "setup_hours": 1,
+      "notes": "training day, room nearly full"
+    },
+    {
+      "booking_ref": "EV-2003",
+      "space": "rooftop",
+      "event_date": "2027-01-02",
+      "guests": 260,
+      "capacity": 200,
+      "status": "confirmed",
+      "capacity_utilisation": 1.3,
+      "deposit_paid_rate": 0.1,
+      "days_to_event": 5,
+      "catering_count": 180,
+      "setup_hours": 0,
+      "notes": "double booking risk on rooftop, deposit unpaid"
     }
   ],
   "compare_records": [
     {
-      "event_ref": "sample-event_ref",
-      "date": "2026-12-23",
-      "guests": "sample-guests",
-      "deposit_paid": "sample-deposit_paid",
-      "occupancy": 10,
-      "deposit_rate": 10,
-      "upsell_value": 10,
-      "notes": "event booking review 3 items, watch deposit unpaid"
+      "booking_ref": "EV-2001",
+      "space": "main-hall",
+      "event_date": "2027-02-14",
+      "guests": 120,
+      "capacity": 180,
+      "status": "confirmed",
+      "capacity_utilisation": 0.67,
+      "deposit_paid_rate": 0.5,
+      "days_to_event": 45
+    },
+    {
+      "booking_ref": "EV-2004",
+      "space": "garden",
+      "event_date": "2027-03-01",
+      "guests": 60,
+      "capacity": 100,
+      "status": "provisional",
+      "capacity_utilisation": 0.6,
+      "deposit_paid_rate": 0.0,
+      "days_to_event": 60
     }
   ]
 }

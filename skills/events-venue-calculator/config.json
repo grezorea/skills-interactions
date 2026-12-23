@@ -1,0 +1,32 @@
+{
+  "skill": "events-venue-calculator",
+  "domain": "events venue",
+  "algorithm": "calculate",
+  "thresholds": {
+    "capacity_watch": 0.9,
+    "deposit_watch_rate": 0.5,
+    "deposit_due_days": 14,
+    "setup_min_hours": 1,
+    "large_event_guests": 200
+  },
+  "weights": {
+    "completeness": 20,
+    "metrics": 70,
+    "risk": 10
+  },
+  "required": [
+    "booking_ref",
+    "space",
+    "event_date",
+    "guests"
+  ],
+  "metrics": [
+    "capacity_utilisation",
+    "deposit_paid_rate",
+    "days_to_event"
+  ],
+  "risks": [
+    "double booking",
+    "deposit unpaid"
+  ]
+}

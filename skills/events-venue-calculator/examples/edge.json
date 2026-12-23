@@ -1,0 +1,49 @@
+{
+  "records": [
+    {
+      "booking_ref": "EV-EDGE",
+      "space": "somewhere",
+      "event_date": "soon",
+      "guests": "lots",
+      "status": "maybe",
+      "capacity_utilisation": "full",
+      "deposit_paid_rate": null,
+      "days_to_event": [],
+      "notes": "vague enquiry export"
+    },
+    {
+      "space": "main-hall",
+      "event_date": "2026-12-24",
+      "guests": 0,
+      "capacity": 180,
+      "status": "confirmed",
+      "capacity_utilisation": 1.4,
+      "deposit_paid_rate": 0.0,
+      "days_to_event": 2
+    },
+    "not-an-object",
+    {
+      "booking_ref": "EV-2001",
+      "space": "main-hall",
+      "event_date": "2027-02-14",
+      "guests": 120,
+      "capacity": 180,
+      "status": "confirmed",
+      "capacity_utilisation": 0.67,
+      "deposit_paid_rate": 0.5,
+      "days_to_event": 45
+    },
+    {
+      "booking_ref": "EV-2001",
+      "space": "main-hall",
+      "event_date": "2027-02-14",
+      "guests": 120,
+      "capacity": 180,
+      "status": "confirmed",
+      "capacity_utilisation": 0.67,
+      "deposit_paid_rate": 0.5,
+      "days_to_event": 45
+    }
+  ],
+  "compare_records": []
+}
